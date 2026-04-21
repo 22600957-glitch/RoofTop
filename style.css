@@ -1,0 +1,199 @@
+.cabeçalho {
+    text-align: center;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    
+}
+.home {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    color: #000;
+     
+}
+.menu {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    color: #000;
+
+}
+.about {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    color: #000;
+
+}
+.pages {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    color: #000;
+
+}
+.blog {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    color: #000;
+
+}
+.gallery {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    color: #000;
+
+}
+
+header a {
+    margin-left: 25px;
+    margin-right: 25px;
+}
+.logo {
+    width: 66.90px;
+    vertical-align: middle;
+    margin-left: 222px;
+    margin-right: 201px;
+}
+
+section {
+height: 78vh;
+
+}
+a:hover{
+    color: #ad9966;
+}
+a{text-decoration: none;
+}
+
+.fundo{
+    background-image: url(carne\ e\ tempero.png);
+    width: 100%;
+    height: 750px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+}
+body{
+    background-repeat: no-repeat;
+    background-position: center;
+    background-position: center top 100px;
+}
+.clara{
+background-image: url(seta\ clara\ esquerda.png);
+width: 92px;
+height: 180px;
+position: absolute;
+left: 0;
+top: 40%;
+}
+
+.clara div{
+position: absolute;
+transform: rotate(90deg);
+top: 45%;
+font-size: 13px;
+transition: 0.3s;
+}
+
+.clara:hover div{
+    transform: rotate(90deg); 
+    transform: translateY(-20%);
+}
+
+.escura{
+background-image: url(direita.png);
+width: 92px;
+height: 180px;
+position: absolute;
+right: 0;
+top: 40%;
+}
+
+.escura div{
+margin-top: 83%;
+position: absolute;
+font-size: 13px;
+color: white;
+transition: 0.3s;
+transform: rotate(-90deg); 
+}
+
+.escura:hover div {
+    transform: rotate(90deg); 
+    transform: translateY(-20%);
+}
+
+.textoCentro {
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+
+}
+span {
+    color: #fff;
+    font-size: 72px;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 16px;
+    letter-spacing: 10.8px;
+}
+
+p{
+    font-size: 18px;
+    color: #fff;
+    font-family:"Roboto", sans-serif;
+    padding-top: 8px;
+    margin-bottom: 16px;
+}
+
+.c{
+    color: #777777;
+}
+
+.retangulo{ width: 60%;
+    margin: auto;
+ }
+
+ .esquerda{
+    width: 49%;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 30%;
+ }
+ .direita{
+ background-color: #faf5f0;
+ display: inline-block;
+ width: 635px;
+ height: 1170px;
+ margin-left: 630px;
+ margin-top: -540px;
+}
+ 
+ .Appetizer{
+    font-family: "Playfair Display";
+    font-size: 21px;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 50px;
+    padding: 20px;
+    text-align: center;
+ }
+
+ .food{
+    color: #777777;
+ }
+
+.lista{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+}
+
+.daily{
+font-weight: 400;
+font-size: 48px;
+}
+
+.imagens{
+    height: 300px;
+}
